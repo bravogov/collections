@@ -44,7 +44,7 @@ jobs:
         with:
           repository: ${{ github.repository }}
           ref: ${{ inputs.ref }}
-      - uses: ruby/setup-ruby@e8944e80fb94b20106697132f8c20c665fab29e9 # v1.325.0
+      - uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973 # v1.349.0
         with:
           bundler-cache: true
       - if: inputs.pact_artifact == ''
