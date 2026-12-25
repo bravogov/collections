@@ -185,6 +185,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@isaacs/nonrecursive-glob-match@npm:^1.1.13":
+  version: 1.1.13
+  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
+  checksum: 04cc5a086bc8acafc01139fbce71df5d7c1e6bcbe78368a7e909ab9e029ba027d8816bddb4e284b25483c1a3272e2ba035bae1ea6281fc6f92dd8d93160e4520
+  languageName: node
+  linkType: hard
+
 "@jasminejs/reporters@npm:^1.1.0":
   version: 1.1.0
   resolution: "@jasminejs/reporters@npm:1.1.0"
@@ -499,12 +506,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brace-expansion@npm:^5.0.8":
-  version: 5.0.9
-  resolution: "brace-expansion@npm:5.0.9"
+"brace-expansion@npm:^5.1.6":
+  version: 5.1.6
+  resolution: "brace-expansion@npm:5.1.6"
   dependencies:
     balanced-match: ^4.0.2
-  checksum: 81d14bf63c4683fa03163320a0686ee34e67c4fba8525c26949cae42aae6020369a3263f01345ec456a8bc572ab762f85216d6700997ae9ef3eeecb7f3d8b28a
+  checksum: f9422d82137ae52f7a53b6eee170d4d844350947726300ef042092a20226521aa704e810d17e2ee9fe8ccee763b8f7fead34f33ed7f1614106e920ab45f55805
   languageName: node
   linkType: hard
 
@@ -592,7 +599,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "collections@workspace:."
   dependencies:
-    jasmine-browser-runner: ^5.0.0
+    jasmine-browser-runner: ^5.1.0
     jasmine-core: ^7.0.2
     standard: ^17.0.0
     stylelint: ^17.15.0
@@ -1583,14 +1590,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob@npm:^10.2.2 || ^11.0.3 || ^12.0.0 || ^13.0.0":
-  version: 13.0.6
-  resolution: "glob@npm:13.0.6"
+"glob@npm:^10.2.2 || ^11.0.3 || ^12.0.0 || ^13.0.0 || ^14.0.0":
+  version: 14.0.9
+  resolution: "glob@npm:14.0.9"
   dependencies:
-    minimatch: ^10.2.2
+    minimatch: ^11.0.8
     minipass: ^7.1.3
-    path-scurry: ^2.0.2
-  checksum: 1eb421c696c66af3c26e4845dbdd222d3b982ede17448456b49272722d872e9a91741b50e4e827370c57d17a39a69790061f45033523f085c076d8fcc0f69d2b
+    path-scurry: ^3.0.0
+  checksum: 366a0fda55ef0389467d69a76eeb4ac01ab87687d40b27d9e737bab4fe4de129df763a6cbde8dc52c1bd70bd9b67587c8d712ca0af16da3439cdb8a282c23b32
   languageName: node
   linkType: hard
 
@@ -2189,20 +2196,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jasmine-browser-runner@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "jasmine-browser-runner@npm:5.0.0"
+"jasmine-browser-runner@npm:^5.1.0":
+  version: 5.1.0
+  resolution: "jasmine-browser-runner@npm:5.1.0"
   dependencies:
     "@jasminejs/reporters": ^1.1.0
     ejs: ^6.0.1
-    glob: ^10.2.2 || ^11.0.3 || ^12.0.0 || ^13.0.0
+    glob: ^10.2.2 || ^11.0.3 || ^12.0.0 || ^13.0.0 || ^14.0.0
     selenium-webdriver: ^4.12.0
     serve-static: ^2.2.0
   peerDependencies:
     jasmine-core: ^7.0.0
   bin:
     jasmine-browser-runner: bin/jasmine-browser-runner
-  checksum: 3395fa728ebdbd4743c76cd842e024453e5a5cbc5328deec15c113762da0a54b2133cf008d4abe692d092cbdcf45f5ec876cae23f27dd14ceb1d3bdfb547eff4
+  checksum: d0a165d8bcb940f22464e887e598e4f35b9811f1f6b4d0e3db08213656ab4691506b27addb5d9445c14cdc9d278c0a5a248ae7bdde505c6d0e002570bf73de29
   languageName: node
   linkType: hard
 
@@ -2491,12 +2498,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:^10.2.2":
-  version: 10.2.6
-  resolution: "minimatch@npm:10.2.6"
+"minimatch@npm:^11.0.8":
+  version: 11.0.24
+  resolution: "minimatch@npm:11.0.24"
   dependencies:
-    brace-expansion: ^5.0.8
-  checksum: 6f3d0ba7654a6d667dc1787a3684192d65e130cbcf02c1b0cf0d0b2f7f69ab41703d4d255dc171632dc25994527a35fb6ea7d44cc6132e4d93de5a2efb210bd1
+    "@isaacs/nonrecursive-glob-match": ^1.1.13
+    brace-expansion: ^5.1.6
+  checksum: a0564e100cf6331bb45be0476e416d6562c125b28406906b2ed80840f1195fa0be22056d47daa1b642a339c7bf76b617a5b2e3ac542555ef103e9ff6e19308b9
   languageName: node
   linkType: hard
 
@@ -2814,13 +2822,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "path-scurry@npm:2.0.2"
+"path-scurry@npm:^3.0.0":
+  version: 3.0.3
+  resolution: "path-scurry@npm:3.0.3"
   dependencies:
     lru-cache: ^11.0.0
     minipass: ^7.1.2
-  checksum: a723afe86e342e19dd1b49ce4f5b64a9a84b1e2e07ffc62f051c11623ecd461b1bf1599eee1ecacfce03dda8b6bb866a5df80c0ded45375d258ff22f631920a7
+  checksum: 15e67929ce14f39dc0f30e9581e97f9506984707d293c03e1dc1be388f84eb903ecd5a0d5b5324df7267f5df56bc02936311386b6230ac1c9ddd22bcd28d8357
   languageName: node
   linkType: hard
 
